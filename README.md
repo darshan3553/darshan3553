@@ -1,11 +1,11 @@
 ## 👋 Darshan
 
-**Student | Computer Science Engineer**
+**Computer Science Engineer**
 
 ---
 
 ### 🎓 About
-I am a Computer Science student with a strong foundation in development. My focus is on creating scalable applications.
+I am a Computer Science Engineer with a strong foundation in development. My focus is on creating scalable applications.
 
 ---
 
