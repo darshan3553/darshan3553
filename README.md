@@ -35,13 +35,6 @@ I am a Computer Science student with a strong foundation in development. My focu
 
 ---
 
-### 📊 GitHub Stats
-![Darshan's GitHub stats](https://github-readme-stats.vercel.app/api?username=darshan3553&show_icons=true&theme=radical)
-
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=darshan3553&layout=compact&theme=radical)
-
----
-
 ### 🌐 Connect
 [![Email](https://img.shields.io/badge/Email-darshangoje%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:darshangoje@gmail.com)
 
